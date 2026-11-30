@@ -1,5 +1,5 @@
 # Clash Meta 专用规则 (简化域名列表格式)
-# 生成时间: 2026-11-29 11:30:15（北京时间）
+# 生成时间: 2026-11-30 11:58:35（北京时间）
 payload:
   - '-normal-lq.zijieapi.com'
   - '0.r.msn.com'
@@ -2590,7 +2590,6 @@ payload:
   - 'api.leadbolt.net'
   - 'api.liumingye.cn'
   - 'api.luckyorange.com'
-  - 'api.megvii.com'
   - 'api.mixpanel.com'
   - 'api.mobgi.com'
   - 'api.mobula.sdk.duapps.com'
@@ -2640,7 +2639,6 @@ payload:
   - 'api.us.hismarttv.com'
   - 'api.usercentrics.eu'
   - 'api.userstyles.org'
-  - 'api.verify.mob.com'
   - 'api.viglink.com'
   - 'api.vip.ptqy.gitv.tv'
   - 'api.voiceads.cn'
@@ -2656,7 +2654,6 @@ payload:
   - 'api.xyhx.org'
   - 'api.y.igexin.com'
   - 'api.yfanads.com'
-  - 'api.youtu.qq.com'
   - 'api.youxiaoad.com'
   - 'api.yunxish.com'
   - 'api.zol.com'
@@ -3285,7 +3282,6 @@ payload:
   - 'bdsp.x.jd.com'
   - 'bdtongfei.cn'
   - 'bduserlog.eastmoney.com'
-  - 'bdxiguaimg.com'
   - 'bdyingxiaocms.cdn.bcebos.com'
   - 'bea-s.dinghuoche.com'
   - 'beacon-us-sjc1.rubiconproject.com'
@@ -11252,7 +11248,6 @@ payload:
   - 'opkkjh.xyz'
   - 'oplustrust.com'
   - 'oppoer.me'
-  - 'oppopay.com'
   - 'opportunarch.iqiyi.com'
   - 'opt5588.nvqiucq.com'
   - 'optaim.com'
@@ -11525,7 +11520,6 @@ payload:
   - 'pass1.soogif.com'
   - 'pass2.soogif.com'
   - 'passport-log.youku.com'
-  - 'passport.kuaishou.com'
   - 'passwordrecovery.cn'
   - 'passwz.com'
   - 'paster-cmp.hismarttv.com'
@@ -14470,7 +14464,6 @@ payload:
   - 'trackjs.com'
   - 'tracklog.58.com'
   - 'tracktp.sigmob.cn'
-  - 'trade.taobao.com'
   - 'tradeadexchange.com'
   - 'tradeccl.com'
   - 'tradplus.cn'

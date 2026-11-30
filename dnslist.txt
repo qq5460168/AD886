@@ -2,8 +2,8 @@
 ! Title: 酷安反馈反馈
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Total Count: 17299
-! Update Time: 2026-11-29 11:30:15（北京时间）
+! Total Count: 17292
+! Update Time: 2026-11-30 11:58:35（北京时间）
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
 ||000123456789.online^
@@ -2593,7 +2593,6 @@
 ||api.leadbolt.net^
 ||api.liumingye.cn^
 ||api.luckyorange.com^
-||api.megvii.com^
 ||api.mixpanel.com^
 ||api.mobgi.com^
 ||api.mobula.sdk.duapps.com^
@@ -2643,7 +2642,6 @@
 ||api.us.hismarttv.com^
 ||api.usercentrics.eu^
 ||api.userstyles.org^
-||api.verify.mob.com^
 ||api.viglink.com^
 ||api.vip.ptqy.gitv.tv^
 ||api.voiceads.cn^
@@ -2659,7 +2657,6 @@
 ||api.xyhx.org^
 ||api.y.igexin.com^
 ||api.yfanads.com^
-||api.youtu.qq.com^
 ||api.youxiaoad.com^
 ||api.yunxish.com^
 ||api.zol.com^
@@ -3288,7 +3285,6 @@
 ||bdsp.x.jd.com^
 ||bdtongfei.cn^
 ||bduserlog.eastmoney.com^
-||bdxiguaimg.com^
 ||bdyingxiaocms.cdn.bcebos.com^
 ||bea-s.dinghuoche.com^
 ||beacon-us-sjc1.rubiconproject.com^
@@ -11255,7 +11251,6 @@
 ||opkkjh.xyz^
 ||oplustrust.com^
 ||oppoer.me^
-||oppopay.com^
 ||opportunarch.iqiyi.com^
 ||opt5588.nvqiucq.com^
 ||optaim.com^
@@ -11528,7 +11523,6 @@
 ||pass1.soogif.com^
 ||pass2.soogif.com^
 ||passport-log.youku.com^
-||passport.kuaishou.com^
 ||passwordrecovery.cn^
 ||passwz.com^
 ||paster-cmp.hismarttv.com^
@@ -14473,7 +14467,6 @@
 ||trackjs.com^
 ||tracklog.58.com^
 ||tracktp.sigmob.cn^
-||trade.taobao.com^
 ||tradeadexchange.com^
 ||tradeccl.com^
 ||tradplus.cn^
