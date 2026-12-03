@@ -1,6 +1,6 @@
 # AdClose 专用广告规则
 # 格式：domain, <域名>
-# 生成时间: 2026-12-03 02:00:38（北京时间）
+# 生成时间: 2026-12-04 05:59:08（北京时间）
 domain, -normal-lq.zijieapi.com
 domain, 0.r.msn.com
 domain, 000123456789.online
@@ -5465,6 +5465,7 @@ domain, dspserver.ad.cmvideo.cn
 domain, dsqzk.cn
 domain, dstbekdf.xyz
 domain, dstbunkfw.xyz
+domain, dstmsz.click
 domain, dsxdn.com
 domain, dt.adsafeprotected.com
 domain, dt243100.com
@@ -11596,6 +11597,7 @@ domain, pee.cn
 domain, pegasus.cmcm.com
 domain, pei-ads.playboy.com
 domain, pejrq.xyz
+domain, pemsrv.com
 domain, pendo.io
 domain, pengauto.cn
 domain, peplle.cn

@@ -1,5 +1,5 @@
 # Clash Meta 专用规则 (简化域名列表格式)
-# 生成时间: 2026-12-03 02:00:38（北京时间）
+# 生成时间: 2026-12-04 05:59:08（北京时间）
 payload:
   - '-normal-lq.zijieapi.com'
   - '0.r.msn.com'
@@ -5465,6 +5465,7 @@ payload:
   - 'dsqzk.cn'
   - 'dstbekdf.xyz'
   - 'dstbunkfw.xyz'
+  - 'dstmsz.click'
   - 'dsxdn.com'
   - 'dt.adsafeprotected.com'
   - 'dt243100.com'
@@ -11596,6 +11597,7 @@ payload:
   - 'pegasus.cmcm.com'
   - 'pei-ads.playboy.com'
   - 'pejrq.xyz'
+  - 'pemsrv.com'
   - 'pendo.io'
   - 'pengauto.cn'
   - 'peplle.cn'
