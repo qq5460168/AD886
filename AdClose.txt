@@ -1,6 +1,6 @@
 # AdClose 专用广告规则
 # 格式：domain, <域名>
-# 生成时间: 2026-12-09 15:29:31（北京时间）
+# 生成时间: 2026-12-10 19:05:46（北京时间）
 domain, -normal-lq.zijieapi.com
 domain, 0.r.msn.com
 domain, 000123456789.online
@@ -206,6 +206,7 @@ domain, 180rgwee.com
 domain, 180zhengkkl.com
 domain, 1813dc.wifwroi.com
 domain, 1814.dkhwyzv.com
+domain, 1823296844.share.123865.com
 domain, 18479.pw
 domain, 186078.com
 domain, 187388.com
@@ -604,6 +605,7 @@ domain, 59gt.cn
 domain, 5dg.me
 domain, 5dian.org
 domain, 5egk.com
+domain, 5f68628d0fb9cdc5-b60e7c2dedba259a.jomoxc.com
 domain, 5gg17gm.com
 domain, 5ggj5cp.com
 domain, 5h3s.live
@@ -646,6 +648,7 @@ domain, 6615338.cn
 domain, 665tl.com
 domain, 6666349.com
 domain, 6669667.com
+domain, 6678888.xyz
 domain, 668in.vip
 domain, 66992949.com
 domain, 66san.com
@@ -1143,6 +1146,7 @@ domain, abrnfctkn.xyz
 domain, absod.video.iqiyi.com
 domain, abtasty.com
 domain, abtest-ch.snssdk.com
+domain, abtest-z.qtfm.cn
 domain, abtest.ai
 domain, abtest.alibaba.com
 domain, abtest.ytkjsh.com
@@ -1161,6 +1165,7 @@ domain, acc.qq.com
 domain, access.if.iqiyi.com
 domain, access.njherald.com
 domain, access.toggle.qq.com
+domain, accounts.feishu.cn.queniurc.com
 domain, acdn.adnxs.com
 domain, acgshenshicha.cn
 domain, acint.net
@@ -2040,6 +2045,7 @@ domain, adtest.theonion.com
 domain, adthor.com
 domain, adtng.com
 domain, adtrack.e.kuaishou.com
+domain, adtrack.qianwen.com
 domain, adtrack.quark.cn
 domain, adtrack.uc.cn
 domain, adtrack.ucweb.com
@@ -2089,6 +2095,7 @@ domain, adview.cn
 domain, advimage.bolink.club
 domain, advlion.com
 domain, advmob.cn
+domain, advmonitor.tantanapp.com
 domain, advombat.ru
 domain, advserver.cgv.vn
 domain, adwangmai.com
@@ -2262,6 +2269,7 @@ domain, aibreeno.com
 domain, aiclk.com
 domain, aicydb.com
 domain, aid.chinayk.com
+domain, aidx.api.moji.com
 domain, aig.aigzg.com
 domain, aihaoduo.cn
 domain, aikan6.com
@@ -2319,6 +2327,7 @@ domain, alfpair.com
 domain, ali-ad.a.yximgs.com
 domain, ali-p2p-v2.pull.yximgs.com
 domain, ali-stats.jpush.cn
+domain, ali.push.yximgs.com.queniulf.com
 domain, alicoccdncnc-xn.inter.71edge.com
 domain, alicoccdnct-xn.inter.71edge.com
 domain, alictibet.com
@@ -2626,6 +2635,7 @@ domain, api.privacy-center.org
 domain, api.push.daoyoudao.com
 domain, api.push.le.com
 domain, api.qcmm07.com
+domain, api.qishui.com.230b2a2545cfa773.queniuck.com
 domain, api.qttunion.com
 domain, api.qvpublish.com
 domain, api.ra2.xlmc.sec.miui.com
@@ -2798,6 +2808,7 @@ domain, applog.musical.ly
 domain, applog.reader.qq.com
 domain, applog.snssdk.com
 domain, applog.uc.cn
+domain, applog.uc.cn.lan
 domain, applog.ucdns.uc.cn
 domain, applog.zijieapi.com
 domain, applogapi.autohome.com.cn
@@ -3665,6 +3676,7 @@ domain, c.45io.com
 domain, c.51y5.net
 domain, c.adbxb.cn
 domain, c.ads.rgyun.com
+domain, c.adtest.cn
 domain, c.algovid.com
 domain, c.amazon-adsystem.com
 domain, c.anmeilai.net
@@ -3985,6 +3997,7 @@ domain, cdn.jwplayer.com
 domain, cdn.komentary.aol.com
 domain, cdn.krxd.net
 domain, cdn.lcali.panweiqiangcc1.cn
+domain, cdn.leadmoad.com
 domain, cdn.liftoff-creatives.io
 domain, cdn.logrocket.io
 domain, cdn.lr-ingest.com
@@ -4656,6 +4669,7 @@ domain, cslbahf.top
 domain, cslpf.cn
 domain, csqiulong.com
 domain, cssstyle.motorcycles
+domain, cstat.g.aaplimg.com
 domain, cstoa.com
 domain, csxjys.com
 domain, csygxdym.com
@@ -4669,6 +4683,7 @@ domain, ctienlf.top
 domain, ctjpqg.cn
 domain, ctobsnssdk.com
 domain, ctquh0q.xyz
+domain, ctrace.sogaha.cn
 domain, ctrmi.cn
 domain, ctrmi.com
 domain, ctsau.xyz
@@ -4784,6 +4799,7 @@ domain, d1pet980gnovm9.cloudfront.net
 domain, d1pmhihatyvp1k.cloudfront.net
 domain, d1q4x2p7t0gq14.cloudfront.net
 domain, d1zgderxoe1a.cloudfront.net
+domain, d2-pro.a.kwimgs.com.queniukr.com
 domain, d2.sina.com.cn
 domain, d2.sinaimg.cn
 domain, d2.yiche.com
@@ -5174,6 +5190,7 @@ domain, dip.szhyzkj.com
 domain, dip.wl963.com
 domain, dip.zgydjr.com
 domain, dipan.com
+domain, direct.ali-tj.applog-lb-v3.lf.bytelb.net
 domain, directrev.com
 domain, dis.crieto.com
 domain, dis.criteo.com
@@ -6632,7 +6649,9 @@ domain, gas.data.pplive.com
 domain, gaszfc.moo39829.net
 domain, gatecollect.kugou.com
 domain, gateway.fortunelounge.com
+domain, gateway.sogou.com
 domain, gateways.s3.amazonaws.com
+domain, gather.colorfulclouds.net
 domain, gb.corp.163.com
 domain, gbcnvip15.com
 domain, gbjluf.cn
@@ -6829,6 +6848,7 @@ domain, gndmnrh.cn
 domain, gnqxd.cn
 domain, gnrnws.cn
 domain, go-mpulse.net
+domain, go.dshtui.com
 domain, go.gogolm.xyz
 domain, go.gotourl.xyz
 domain, go.gotourls.bid
@@ -7330,6 +7350,7 @@ domain, hlryzsqo.icu
 domain, hlzyb.cn
 domain, hm-tjj.1vztxr.com
 domain, hm.l.qq.com
+domain, hm4onf39cr0b.cc
 domain, hmcubp.top
 domain, hmjhnkas.com
 domain, hmjs.cnmo-img.com.cn
@@ -7585,6 +7606,7 @@ domain, i-fk.cn
 domain, i-game.book.qq.com
 domain, i-hl.snssdk.com
 domain, i-mobile.co.jp
+domain, i-monetization.finzfin.com
 domain, i.bigmir.net
 domain, i.cidianwang.com
 domain, i.clkservice.youdao.com
@@ -7652,6 +7674,7 @@ domain, iadsdk.qtlcdn.com
 domain, iadworkbench-soak.iad.apple.com
 domain, iadworkbench.apple.com
 domain, ianyshare.xyz
+domain, ias-feeds-cn.heytapmobi.com
 domain, iask.qq.com
 domain, ib-hl.snssdk.com
 domain, ib.adnxs.co
@@ -7667,6 +7690,7 @@ domain, ic.adobe.io
 domain, ic.wps.cn
 domain, icast.cn
 domain, icdxc.com
+domain, iceudpstat.xdrtc.com
 domain, ichannel.snssdk.com
 domain, ichaosheng.com
 domain, iciclle.com
@@ -8067,6 +8091,7 @@ domain, iosppk.com
 domain, ioswhi.com
 domain, iot-eu-logser.realme.com
 domain, iot-logser.realme.com
+domain, iota.coloros.com
 domain, ip-geo.iqiyi.com
 domain, ip.hivps.xyz
 domain, ip.tianqiapi.com
@@ -8789,6 +8814,7 @@ domain, kb1ve043.top
 domain, kb5ke.xyz
 domain, kb8ixcm.cn
 domain, kbae.qiqqh.cn
+domain, kbd-metrics-cn.heytapmobi.com
 domain, kbneks00.online
 domain, kbnetworkz.s3.amazonaws.com
 domain, kbuu217.cc
@@ -8996,6 +9022,7 @@ domain, kslbahd.top
 domain, ksnhisw.moyangxiangshop.com
 domain, ksnia.jincheng-bio.com
 domain, ksnias.duannianc3.com
+domain, kspc.push.yximgs.com
 domain, ksqfwxu.cn
 domain, ksr.juuhe.com
 domain, ksrsy.com
@@ -9197,6 +9224,7 @@ domain, lf-fe.fqnovelstatic.com
 domain, lf-leads-fe-scm.bytecdn.com
 domain, lf-reward-video.bytedcdn.com
 domain, lf-wkrs.wkbrowser.com
+domain, lf26-open-ma-pkg-sign.bytemastatic.com
 domain, lf26-sf-be-pack-sign.pglstatp-toutiao.com
 domain, lf3-ad-union-sdk.pglstatp-toutiao.com
 domain, lf3-analytics.bytescm.com
@@ -9437,6 +9465,7 @@ domain, log.byteoversea.com
 domain, log.cs.pp.cn
 domain, log.daqi.com
 domain, log.fc.yahoo.com
+domain, log.gd121.cn
 domain, log.hunantv.com
 domain, log.iflytek.com
 domain, log.ireader.com
@@ -9449,6 +9478,7 @@ domain, log.music.baidu.com
 domain, log.outbrain.com
 domain, log.pinterest.com
 domain, log.popin.cc
+domain, log.qishui.com
 domain, log.snssdk.com.bytedns.net
 domain, log.stat.kugou.com
 domain, log.tagtic.cn
@@ -10079,6 +10109,7 @@ domain, mads.suning.com
 domain, madserving.com
 domain, magellan.alimama.com
 domain, magicacid.cn
+domain, magicmarketing-drcn.platform.hihonorcloud.com
 domain, magicwindow.cn
 domain, magnetic.t.domdex.com
 domain, magsrv.com
@@ -10139,6 +10170,7 @@ domain, marketgid.com
 domain, marketing.888.com
 domain, marketing.etouch.cn
 domain, marketing.wsljf.xyz
+domain, marketingapi.hellobike.com
 domain, marketingplatform.google.com
 domain, marketingsolutions.yahoo.com
 domain, marketo.com
@@ -10674,6 +10706,7 @@ domain, muhnbc.cn
 domain, mujkdna.xyz
 domain, multi-az-ad.kuaishou.cn
 domain, multi-az-ad.kuaishou.com
+domain, multi-az-ulog.gifshow.com
 domain, multisigx1.academy
 domain, munchkin.marketo.net
 domain, mus-nettech.youku.com
@@ -10683,6 +10716,7 @@ domain, music.httpdns.c.163.com
 domain, musicoholics.com
 domain, musicps.p2p.qq.com
 domain, musicpunch.p2p.qq.com
+domain, musicserver.haitangw.cc
 domain, musicstun.p2p.qq.com
 domain, musik-mp3.info
 domain, muxing.city
@@ -11019,6 +11053,7 @@ domain, nr-data.net
 domain, nr.taboola.com
 domain, nr1234.com
 domain, nr8bs7xmc.pubend57124.top
+domain, nres-adg-static.pstatic.net
 domain, nrjzkj.cn
 domain, nryiou.cn
 domain, nryqr.cn
@@ -11924,6 +11959,7 @@ domain, pro.heiguang.com
 domain, pro.hoye.letv.com
 domain, pro.iweihai.cn
 domain, pro.letv.com
+domain, pro.m.jd-ad.info
 domain, probes.cedexis.com
 domain, procdn.asia
 domain, prod-mediate-events.applovin.com
@@ -11944,6 +11980,7 @@ domain, promote.caixin.com
 domain, promote.pair.com
 domain, promotion-partner.kuaishou.com
 domain, promotion.gomlab.com
+domain, promotion.pddpic.com
 domain, promotions.iasbet.com
 domain, propeller-tracking.com
 domain, propellerads.com
@@ -12281,6 +12318,7 @@ domain, qslbahy.top
 domain, qss-client.qq.com
 domain, qstzar.cn
 domain, qt.biqugezw.com
+domain, qt.haitangw.net
 domain, qt002x.corp.youdao.com
 domain, qtaeixd.com
 domain, qtd95fj.online
@@ -12303,6 +12341,7 @@ domain, qudajie.com
 domain, queene.cn
 domain, query.dcdn.baidu.com
 domain, questionmarket.com
+domain, quicktracking-api.bigdatacq.com
 domain, qujishu.com
 domain, qumi.com
 domain, quminglemei.com
@@ -12855,6 +12894,7 @@ domain, s.zxwdw.com
 domain, s01.peplle.cn
 domain, s03.optimix.asia
 domain, s1-a1.global-cdn.me
+domain, s1-hb1az3-idc-music-promote.kuaishou.cn
 domain, s1.2mdn.net
 domain, s1.cdn-sg.advlion.com
 domain, s1.cmfu.com
@@ -13181,6 +13221,7 @@ domain, sensifyfugged.com
 domain, sensors-log.dongqiudi.com
 domain, sensorsdata.cmcc-cs.cn
 domain, sensorsdata.ruguoapp.com
+domain, sensorsdata.xunyou.mobi
 domain, sentiance.com
 domain, sentry-app.ireader.com
 domain, sentry.d.xiaomi.net
@@ -13339,6 +13380,7 @@ domain, shrsl.com
 domain, shsunedu.com
 domain, shtatuo.cn
 domain, shtt.shuqw.com
+domain, shturl.c
 domain, shua-music.shinet.cn
 domain, shucaihangjia.com
 domain, shufapeixun.shop
@@ -13450,6 +13492,7 @@ domain, slog.sina.com.cn
 domain, slonlyuse.shop
 domain, slot.union.ucweb.com
 domain, sls-android.cn-beijing.log.aliyuncs.com
+domain, slssba.dmpdmp.com
 domain, slsuggestion.live
 domain, slutcmail.com
 domain, slzs.52xiyou.com
@@ -13526,6 +13569,7 @@ domain, son-in-lawmorbid.com
 domain, song.fanxing.kugou.com
 domain, song001.com
 domain, sonomoyo.com
+domain, sophon.howxm.com
 domain, sos0easy.com
 domain, sou.dkdlsj.com
 domain, sou.xanbhx.com
@@ -13890,6 +13934,7 @@ domain, swpgjai.pop.weddingeeos.com
 domain, swquery.apple.com
 domain, swwwxww.oss-cn-hangzhou.aliyuncs.com
 domain, swx.0.0.0.0.cn
+domain, sx-common-all.volcgtm.com
 domain, sxbhzs.net
 domain, sxdyrq.com
 domain, sxguowei.com
@@ -14166,6 +14211,7 @@ domain, tdayi.com
 domain, tdc.qq.com
 domain, tdcv3.talkingdata.net
 domain, tdigcw.com
+domain, tdnsstic1.cn
 domain, tdrec.youku.com
 domain, tdsdk.cpatrk.net
 domain, tdsdk.xdrig.com
@@ -14224,6 +14270,7 @@ domain, tfttbd.xyz
 domain, tfutcmail.com
 domain, tfzozf.xyz
 domain, tg.1155t.cn
+domain, tg.123709.xyz
 domain, tg.52digua.com
 domain, tg.cn
 domain, tg.jifen.2345.com
@@ -14480,6 +14527,7 @@ domain, trackercdnbj.kugou.com
 domain, trackersimulator.org
 domain, tracking-adnet.vivo.com.cn
 domain, tracking-server-prod-1.zenmxapps.com
+domain, tracking.dlbrowser.com
 domain, tracking.india.miui.com
 domain, tracking.intl.miui.com
 domain, tracking.kdnet.net
@@ -14734,7 +14782,9 @@ domain, uapi.punchbox.org
 domain, ubixioe.com
 domain, ubm.fangtoo.com
 domain, ubmcmm.baidustatic.com
+domain, ubt.hellobike.com
 domain, ubxqerc.cn
+domain, uc-track-gl.heytapmobi.com
 domain, uc.haoyunyuan.cc
 domain, uc.qq.uuaoz.com
 domain, uc.xiansuper.com
@@ -14848,6 +14898,7 @@ domain, um5xcgngmart.xyz
 domain, umami-s2.mdjpxw.com
 domain, umbrellaomendear.com
 domain, umdc.aliapp.org
+domain, umdc.aliapp.org.lan
 domain, umeng.co
 domain, umeng.com
 domain, umengacs.m.taobao.com
@@ -15023,6 +15074,7 @@ domain, usrzh.cn
 domain, uss-pid.lenovomm.com
 domain, usync.aws.rubiconproject.com
 domain, ut.iadsdk.apple.com
+domain, ut.xiaojukeji.com
 domain, ut2.shuqistat.com
 domain, utienlt.top
 domain, util.nphoto.net
@@ -15115,6 +15167,7 @@ domain, v2.reachmax.cn
 domain, v2.uyan.cc
 domain, v2.yunxish.com
 domain, v20.events.data.microsoft.com
+domain, v22.kwaicdn.com.wsdvs.com.redmid.com
 domain, v26-reading.qznovelvod.com
 domain, v27rdv-oswguv4f0j2t-007.pmwgmg.cn
 domain, v2mi.gdt.qq.com
@@ -15239,6 +15292,7 @@ domain, vgijoh.com
 domain, vhhvldyuhm.xyz
 domain, vhjxrj.xyz
 domain, vhs.wwstat.com
+domain, vhs.wwstat.com.lan
 domain, vhsutpgui.xyz
 domain, vhulan.com
 domain, vhutitpu.icu
@@ -15447,8 +15501,10 @@ domain, w1.askwai.com
 domain, w1.diaoyou.com
 domain, w1.gskwai.com
 domain, w1.luckyorange.com
+domain, w2.bpaykwai.com.queniuiy.com
 domain, w2.eckwai.com
 domain, w2.gskwai.com
+domain, w2.paykwai.com.queniukr.com
 domain, w2528.com
 domain, w3.yinyuehu.cn
 domain, w33pp9.cdn.haobanrb.com
@@ -15766,6 +15822,7 @@ domain, ws.progrss.yahoo.com
 domain, ws.sj.qq.com
 domain, ws.tapjoyads.com
 domain, ws.voiceads.cn
+domain, ws03.push.yximgs.com
 domain, ws1.datouniao.com
 domain, ws2.cootekservice.com
 domain, ws2.datouniao.com
@@ -16756,6 +16813,7 @@ domain, ynfxxbp.xyz
 domain, ynhskc.yishenwenhua.xyz
 domain, ynmbz.com
 domain, ynslvyou.com
+domain, ynuf.aliapp.org
 domain, yoccj.cn
 domain, yocdk.com
 domain, yoda.kwd.inkuai.com
@@ -17239,6 +17297,7 @@ domain, zt-uc-baidu.cc
 domain, zt.gifshow.com
 domain, zt.jd.com
 domain, zt2088.com
+domain, ztb-quicktracking-api.zj.gov.cn
 domain, ztidu.com
 domain, ztqdkzn.cn
 domain, ztshg.cn
