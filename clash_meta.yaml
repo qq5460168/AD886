@@ -1,5 +1,5 @@
 # Clash Meta 专用规则 (简化域名列表格式)
-# 生成时间: 2026-12-24 11:01:05（北京时间）
+# 生成时间: 2026-12-25 10:54:19（北京时间）
 payload:
   - '-normal-lq.zijieapi.com'
   - '0.r.msn.com'
@@ -8724,7 +8724,6 @@ payload:
   - 'js9318.bllzgqbyp.com'
   - 'jsadt.com'
   - 'jsapi.html5.qq.com'
-  - 'jsapi.qq.com'
   - 'jsb.qianzhan.com'
   - 'jsb.zijieapi.com'
   - 'jsc.adskeeper.co.uk'
