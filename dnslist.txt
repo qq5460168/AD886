@@ -2,8 +2,8 @@
 ! Title: 酷安反馈反馈
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Total Count: 18470
-! Update Time: 2026-12-28 10:41:35（北京时间）
+! Total Count: 18483
+! Update Time: 2026-12-29 12:33:58（北京时间）
 ||-normal-lq.zijieapi.com^
 ||0.r.msn.com^
 ||000123456789.online^
@@ -2606,6 +2606,7 @@
 ||analytics.snssdk.com^
 ||analytics.tiktok.com^
 ||analytics.twitter.com^
+||analytics.us.tiktok.com^
 ||analytics.usecalcpro.com^
 ||analytics.woozooo.com^
 ||analytics.yahoo.com^
@@ -3772,6 +3773,7 @@
 ||brandadsstatic.vivo.com.cn^
 ||brandlog.vivo.com.cn^
 ||brandshow.58.com^
+||brandvideo.biz.weibo.com^
 ||brcache.madthumbs.com^
 ||breenomeet.cc^
 ||breeze.olclient.baofeng.com^
@@ -4425,6 +4427,7 @@
 ||cheda10.icu^
 ||cheda7.icu^
 ||cheh9k4t.com^
+||cheka.biz.weibo.com^
 ||chemdraw.com.cn^
 ||chemdraw.com^
 ||chemist68.top^
@@ -6494,6 +6497,7 @@
 ||ewfsef.com^
 ||ewrwf.com^
 ||ewtyewj.com^
+||ex.m.jd.com^
 ||ex.mobmore.com^
 ||ex.puata.info^
 ||ex.qq.com^
@@ -12672,6 +12676,8 @@
 ||prebid.adnxs.com^
 ||predic.io^
 ||prelandappslab.com^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||prerollads.ign.com^
 ||preulogs.umeng.com^
 ||prewxacode.wxqcloud.qq.com.cn^
@@ -13943,6 +13949,7 @@
 ||sdk.verification.jiguang.cn^
 ||sdk.zhangyuyidong.cn^
 ||sdk2xr232.top^
+||sdkaction.biz.weibo.com^
 ||sdkapi.cloooud.com^
 ||sdkapi.richmob.cn^
 ||sdkapiv2.bizport.cn^
@@ -13950,8 +13957,10 @@
 ||sdkapp.uve.weibo.com^
 ||sdkauth.hpplay.cn^
 ||sdkcfg.adintl.cn^
+||sdkclick.biz.weibo.com^
 ||sdkclick.com^
 ||sdkclick.mobile.sina.cn^
+||sdkclick.uve.weibo.com^
 ||sdkconf.adbiding.com^
 ||sdkconf.avlyun.com^
 ||sdkconfig.ad.india.xiaomi.com^
@@ -13973,6 +13982,7 @@
 ||sdklog.uu.cc^
 ||sdklog.zhangyuyidong.cn^
 ||sdkm.w.inmobi.cn^
+||sdkmonitor.biz.weibo.com^
 ||sdkoptedge.chinanetcenter.com^
 ||sdkpay.uu.cc^
 ||sdkreport.e.qq.com^
@@ -14030,6 +14040,7 @@
 ||security.browser.miui.com^
 ||security.snssdk.com^
 ||securitymobile.club^
+||seeds-sina.xycdn.com^
 ||seen.h01ce.cn^
 ||seen.hgo7r.cn^
 ||seewhy.com^
@@ -14125,6 +14136,7 @@
 ||sgtm.nauticpro.dk^
 ||sgvip.chinahdcm.com^
 ||sh-qiruizx.com^
+||sh.jd.com^
 ||sh.qihoo.com^
 ||sh.shuqw.com^
 ||sh996.dftoutiao.com^
@@ -16438,6 +16450,7 @@
 ||vres.kkys7.com^
 ||vrlvnz.xyz^
 ||vrr.name^
+||vs.biz.weibo.com^
 ||vs.funshion.com^
 ||vs1.szcu.u3.ucweb.com^
 ||vs19.gzcu.u3.ucweb.com^
